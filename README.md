@@ -2,7 +2,7 @@
 
 A console program that designs a simple house: you enter the dimensions of the house, a door and windows, pick materials, and it draws the result as ASCII art and totals the price.
 
-![img](https://i.ibb.co/nQqcsKg/Demo.png)
+![Demo of the console output](https://i.ibb.co/nQqcsKg/Demo.png)
 
 ## Status
 
@@ -28,7 +28,3 @@ With multi-config generators such as Visual Studio the executable is in a `Debug
 
 - `ConsoleDrawer/` - library that draws lines, boxes and circles on a character canvas
 - `HouseBuilder/` - the program: builder, house, door, window, input and output
-
-## License
-
-MIT, see [LICENSE](LICENSE).
